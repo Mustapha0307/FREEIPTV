@@ -1,0 +1,11 @@
+@import "tailwindcss";
+ .custom-scroolbar::-webkit-scrollbar{
+    /* scrollbar-color: #4B5563 transparent; */
+    width: 6px;
+} 
+.custom-scroolbar::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background: #9fa1a3;
+    width: 2px;
+}
+button:focus{border: none;}
